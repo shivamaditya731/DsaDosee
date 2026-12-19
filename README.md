@@ -41,4 +41,8 @@
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/shivamaditya731/DsaDosee/tree/master/0344-reverse-string) |
+## Linked List
+|  |
+| ------- |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/shivamaditya731/DsaDosee/tree/master/0083-remove-duplicates-from-sorted-list) |
 <!---LeetCode Topics End-->
